@@ -1,0 +1,92 @@
+{
+  "site": {
+    "name": "Chi Translating",
+    "tagline": "کتاب، ترجمه و آموزش طب چینی",
+    "currency": "تومان"
+  },
+  "settings": {
+    "heroEyebrow": "منابع معتبر، بیان روان فارسی",
+    "heroTitle": "کتاب‌های تخصصی را شفاف‌تر و عمیق‌تر بخوانید",
+    "heroDescription": "Chi Translating کتاب‌ها و ترجمه‌های حوزهٔ طب چینی، چی‌گونگ و حکمت تائو را در یک کتابخانهٔ منظم ارائه می‌دهد و محتوای آموزشی مرتبط را در دسترس خوانندگان قرار می‌دهد.",
+    "libraryTitle": "عنوان‌های موجود در برنامهٔ ترجمه و انتشار",
+    "footerDescription": "مرجعی فارسی برای معرفی و ارائهٔ ترجمه‌های تخصصی طب چینی، چی‌گونگ و متون کلاسیک.",
+    "aboutDescription": "هدف سایت این است که خواننده پیش از خرید ترجمهٔ هر کتاب، عنوان، نویسنده، موضوع، وضعیت ترجمه، مشخصات مترجم، فهرست مطالب و نمونهٔ مطالعه را شفاف ببیند."
+  },
+  "books": [
+    {
+      "id": "book-chinese-medical-qigong",
+      "title": "Chinese Medical QiGong",
+      "author": "",
+      "category": "چی‌گونگ پزشکی",
+      "status": "اطلاعات تکمیلی به‌زودی",
+      "description": "جزئیات ترجمه، نمونهٔ مطالعه، قیمت و شیوهٔ تهیهٔ این عنوان از پنل مدیریت تکمیل می‌شود.",
+      "price": "",
+      "sampleUrl": "",
+      "purchaseUrl": "",
+      "cover": "olive"
+    },
+    {
+      "id": "book-awaken-healing-energy",
+      "title": "Awaken_The_Healing_Energy_Through_Tao",
+      "author": "",
+      "category": "تائو و انرژی",
+      "status": "اطلاعات تکمیلی به‌زودی",
+      "description": "جزئیات ترجمه، نمونهٔ مطالعه، قیمت و شیوهٔ تهیهٔ این عنوان از پنل مدیریت تکمیل می‌شود.",
+      "price": "",
+      "sampleUrl": "",
+      "purchaseUrl": "",
+      "cover": "sage"
+    },
+    {
+      "id": "book-jerry-alan-johnson",
+      "title": "Chinese Medical Qigong Therapy Jerry Alan Johnson",
+      "author": "Jerry Alan Johnson",
+      "category": "چی‌گونگ پزشکی",
+      "status": "اطلاعات تکمیلی به‌زودی",
+      "description": "جزئیات ترجمه، نمونهٔ مطالعه، قیمت و شیوهٔ تهیهٔ این عنوان از پنل مدیریت تکمیل می‌شود.",
+      "price": "",
+      "sampleUrl": "",
+      "purchaseUrl": "",
+      "cover": "ink"
+    },
+    {
+      "id": "book-chinese-medicine-psychology",
+      "title": "chinese-medicine-psychology",
+      "author": "",
+      "category": "روان‌شناسی طب چینی",
+      "status": "اطلاعات تکمیلی به‌زودی",
+      "description": "جزئیات ترجمه، نمونهٔ مطالعه، قیمت و شیوهٔ تهیهٔ این عنوان از پنل مدیریت تکمیل می‌شود.",
+      "price": "",
+      "sampleUrl": "",
+      "purchaseUrl": "",
+      "cover": "mono"
+    },
+    {
+      "id": "book-giovanni-maciocia-2",
+      "title": "Giovanni_Maciocia_CAcNanjing_The 2",
+      "author": "Giovanni Maciocia",
+      "category": "طب چینی",
+      "status": "اطلاعات تکمیلی به‌زودی",
+      "description": "عنوان فایل عیناً مطابق فهرست ثبت شده است و نام کامل کتاب از پنل مدیریت قابل ویرایش است.",
+      "price": "",
+      "sampleUrl": "",
+      "purchaseUrl": "",
+      "cover": "olive-dark"
+    },
+    {
+      "id": "book-yellow-emperors-classic",
+      "title": "The Yellow Emperor's Classic of - Maoshing Ni",
+      "author": "Maoshing Ni",
+      "category": "متون کلاسیک",
+      "status": "اطلاعات تکمیلی به‌زودی",
+      "description": "جزئیات ترجمه، نمونهٔ مطالعه، قیمت و شیوهٔ تهیهٔ این عنوان از پنل مدیریت تکمیل می‌شود.",
+      "price": "",
+      "sampleUrl": "",
+      "purchaseUrl": "",
+      "cover": "sage-light"
+    }
+  ],
+  "posts": [],
+  "sections": [],
+  "testimonials": []
+}

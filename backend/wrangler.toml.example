@@ -1,0 +1,22 @@
+name = "chi-translating-content"
+main = "worker.js"
+compatibility_date = "2026-08-01"
+
+[vars]
+ADMIN_USERNAME = "Mehrshad"
+ALLOWED_ORIGIN = "https://mmaral36552-glitch.github.io"
+PUBLIC_SITE_URL = "https://mmaral36552-glitch.github.io/Advanced-translating"
+
+[[d1_databases]]
+binding = "CONTENT_DB"
+database_name = "chi-translating-content"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "BOOK_FILES"
+bucket_name = "chi-translating-books"
+
+# این سه مقدار را به‌صورت Secret ثبت کنید و هرگز در این فایل ننویسید:
+# ADMIN_PASSWORD
+# SESSION_SECRET
+# ZARINPAL_MERCHANT_ID

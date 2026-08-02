@@ -1,0 +1,10 @@
+{
+  "name": "Chi Translating",
+  "short_name": "Chi",
+  "description": "کتاب، ترجمه و آموزش طب چینی",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#313826",
+  "icons": [{"src":"assets/img/favicon.svg","sizes":"any","type":"image/svg+xml"}]
+}

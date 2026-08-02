@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://mmaral36552-glitch.github.io/Advanced-translating/sitemap.xml

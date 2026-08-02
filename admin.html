@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#313826">
+  <title>مدیریت محتوا | Chi Translating</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site-config.js" defer></script>
+  <script src="assets/js/admin.js" defer></script>
+</head>
+<body class="admin-page">
+  <main class="admin-shell">
+    <a class="brand admin-brand" href="index.html"><img src="assets/img/brand-mark.svg" alt=""><span class="brand-copy"><strong>Chi Translating</strong><span>پنل مدیریت محتوا</span></span></a>
+
+    <section class="login-card" data-login-view>
+      <span class="eyebrow">ورود امن</span>
+      <h1>مدیریت سایت</h1>
+      <p>نام کاربری و رمز عبور فقط برای ورود به سرویس مدیریت ارسال می‌شوند و داخل فایل‌های عمومی سایت ذخیره نشده‌اند.</p>
+      <form id="admin-login" class="admin-form">
+        <div class="field"><label for="admin-username">نام کاربری</label><input id="admin-username" name="username" autocomplete="username" required></div>
+        <div class="field"><label for="admin-password">رمز عبور</label><input id="admin-password" name="password" type="password" autocomplete="current-password" required></div>
+        <button class="btn btn--primary" type="submit">ورود</button>
+      </form>
+      <p class="admin-message" data-admin-message role="status"></p>
+    </section>
+
+    <section class="admin-dashboard" data-dashboard hidden>
+      <header class="admin-topbar"><div><span class="eyebrow">داشبورد</span><h1>مدیریت محتوای سایت</h1></div><button class="btn btn--secondary btn--small" type="button" data-logout>خروج</button></header>
+      <nav class="admin-tabs" aria-label="بخش‌های مدیریت">
+        <button class="chip active" type="button" data-tab="books">کتاب‌ها</button>
+        <button class="chip" type="button" data-tab="posts">پست‌ها</button>
+        <button class="chip" type="button" data-tab="sections">سکشن‌ها</button>
+        <button class="chip" type="button" data-tab="settings">متن‌های سایت</button>
+        <button class="chip" type="button" data-tab="orders">سفارش‌ها</button>
+        <button class="chip" type="button" data-tab="reviews">نظرها</button>
+      </nav>
+
+      <section class="admin-panel active" data-panel="books">
+        <div class="admin-grid">
+          <form class="admin-editor" data-item-form="book">
+            <input type="hidden" name="id"><h2>افزودن یا ویرایش کتاب</h2>
+            <input type="hidden" name="coverKey"><input type="hidden" name="sourceFileKey"><input type="hidden" name="sampleFileKey"><input type="hidden" name="translationFileKey">
+            <div class="field"><label>نام کامل کتاب</label><input name="title" dir="ltr" required></div>
+            <div class="field"><label>عنوان اصلی یا عنوان فرعی</label><input name="originalTitle" dir="ltr"></div>
+            <div class="form-grid"><div class="field"><label>نویسنده</label><input name="author" dir="ltr"></div><div class="field"><label>مترجم فارسی</label><input name="translator"></div></div>
+            <div class="form-grid"><div class="field"><label>موضوع</label><input name="category"></div><div class="field"><label>تعداد صفحات ترجمه</label><input name="pageCount" inputmode="numeric"></div></div>
+            <div class="form-grid"><div class="field"><label>وضعیت ترجمه</label><input name="translationStatus" placeholder="مثلاً آمادهٔ خرید"></div><div class="field"><label>قیمت ترجمه (تومان)</label><input name="price" type="number" min="0" inputmode="numeric"></div></div>
+            <div class="field"><label>معرفی کوتاه برای کارت کتاب</label><textarea name="shortDescription"></textarea></div>
+            <div class="field"><label>معرفی کامل کتاب</label><textarea name="fullDescription" class="tall"></textarea></div>
+            <div class="field"><label>فهرست مطالب ترجمه (هر عنوان در یک خط)</label><textarea name="tableOfContents" class="tall"></textarea></div>
+            <div class="field"><label>شناسهٔ پست‌های آموزشی مرتبط (هر شناسه در یک خط)</label><textarea name="relatedPostIds"></textarea></div>
+            <div class="form-grid"><div class="field"><label>وضعیت نمایش</label><select name="publishStatus"><option value="published">نمایش در سایت</option><option value="draft">پیش‌نویس</option></select></div><div class="field"><label>سبک جلد جایگزین</label><select name="cover"><option>olive</option><option>sage</option><option>ink</option><option>mono</option><option>olive-dark</option><option>sage-light</option></select></div></div>
+            <fieldset class="upload-fieldset"><legend>فایل‌های مربوط به کتاب</legend><p>ابتدا اطلاعات را ذخیره کنید؛ فایل‌های انتخابی بلافاصله پس از ذخیره بارگذاری می‌شوند.</p>
+              <div class="upload-grid"><label class="upload-box">تصویر جلد<input type="file" accept="image/jpeg,image/png,image/webp" data-upload="coverKey"><small data-file-state="coverKey">فایلی انتخاب نشده</small></label><label class="upload-box">PDF کتاب اصلی<input type="file" accept="application/pdf,.epub" data-upload="sourceFileKey"><small data-file-state="sourceFileKey">فایلی انتخاب نشده</small></label><label class="upload-box">نمونهٔ ترجمه<input type="file" accept="application/pdf" data-upload="sampleFileKey"><small data-file-state="sampleFileKey">فایلی انتخاب نشده</small></label><label class="upload-box">فایل نهایی ترجمه<input type="file" accept="application/pdf,.epub,.zip" data-upload="translationFileKey"><small data-file-state="translationFileKey">فایلی انتخاب نشده</small></label></div>
+            </fieldset>
+            <div class="editor-actions"><button class="btn btn--primary" type="submit">ذخیره کتاب و فایل‌ها</button><button class="btn btn--ghost" type="reset" data-reset-form>فرم تازه</button></div>
+          </form>
+          <div class="admin-list" data-list="book"></div>
+        </div>
+      </section>
+
+      <section class="admin-panel" data-panel="settings"><form class="admin-editor settings-editor" data-item-form="settings"><input type="hidden" name="id" value="site-settings"><h2>ویرایش متن‌های اصلی سایت</h2><p>این متن‌ها بدون ورود به GitHub در صفحهٔ خانه و بخش‌های عمومی تغییر می‌کنند.</p><div class="field"><label>عبارت بالای تیتر صفحهٔ خانه</label><input name="heroEyebrow"></div><div class="field"><label>تیتر اصلی صفحهٔ خانه</label><input name="heroTitle"></div><div class="field"><label>متن معرفی صفحهٔ خانه</label><textarea name="heroDescription"></textarea></div><div class="field"><label>عنوان بخش کتابخانه</label><input name="libraryTitle"></div><div class="field"><label>توضیح فوتر</label><textarea name="footerDescription"></textarea></div><div class="field"><label>متن دربارهٔ ما</label><textarea name="aboutDescription" class="tall"></textarea></div><input type="hidden" name="publishStatus" value="published"><div class="editor-actions"><button class="btn btn--primary" type="submit">ذخیره متن‌های سایت</button></div></form></section>
+
+      <section class="admin-panel" data-panel="orders"><div class="admin-editor"><h2>سفارش‌های ترجمه</h2><p>پرداخت‌های موفق، ناموفق و در انتظار اینجا ثبت می‌شوند.</p><div class="admin-list" data-orders-list></div></div></section>
+
+      <section class="admin-panel" data-panel="posts">
+        <div class="admin-grid">
+          <form class="admin-editor" data-item-form="post"><input type="hidden" name="id"><h2>افزودن یا ویرایش پست</h2>
+            <div class="field"><label>عنوان</label><input name="title" required></div><div class="field"><label>دسته‌بندی</label><input name="category"></div><div class="field"><label>خلاصه</label><textarea name="excerpt"></textarea></div><div class="field"><label>متن</label><textarea name="content" class="tall"></textarea></div><div class="field"><label>لینک مطلب کامل</label><input name="url" type="url" dir="ltr"></div><div class="field"><label>وضعیت</label><select name="publishStatus"><option value="published">منتشرشده</option><option value="draft">پیش‌نویس</option></select></div>
+            <div class="editor-actions"><button class="btn btn--primary" type="submit">ذخیره پست</button><button class="btn btn--ghost" type="reset" data-reset-form>فرم تازه</button></div>
+          </form>
+          <div class="admin-list" data-list="post"></div>
+        </div>
+      </section>
+
+      <section class="admin-panel" data-panel="sections">
+        <div class="admin-grid">
+          <form class="admin-editor" data-item-form="section"><input type="hidden" name="id"><h2>افزودن یا ویرایش سکشن صفحهٔ خانه</h2>
+            <div class="field"><label>عبارت بالای عنوان</label><input name="eyebrow"></div><div class="field"><label>عنوان</label><input name="title" required></div><div class="field"><label>متن</label><textarea name="body"></textarea></div><div class="form-grid"><div class="field"><label>متن دکمه</label><input name="ctaLabel"></div><div class="field"><label>لینک دکمه</label><input name="ctaUrl" dir="ltr"></div></div><div class="field"><label>وضعیت</label><select name="publishStatus"><option value="published">نمایش در سایت</option><option value="draft">پنهان</option></select></div>
+            <div class="editor-actions"><button class="btn btn--primary" type="submit">ذخیره سکشن</button><button class="btn btn--ghost" type="reset" data-reset-form>فرم تازه</button></div>
+          </form>
+          <div class="admin-list" data-list="section"></div>
+        </div>
+      </section>
+
+      <section class="admin-panel" data-panel="reviews"><div class="admin-editor"><h2>نظرهای ثبت‌شده</h2><p>فقط نظرهایی که تأیید می‌کنید در سایت نمایش داده می‌شوند.</p><div class="admin-list" data-reviews-list></div></div></section>
+      <p class="admin-message" data-dashboard-message role="status"></p>
+    </section>
+  </main>
+</body>
+</html>
